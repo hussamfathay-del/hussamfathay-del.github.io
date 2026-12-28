@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.elarabygames.gemquest",
+        "sha256_cert_fingerprints": ["24:C5:B1:C7:9A:0A:A7:05:8B:C4:B4:56:26:E6:86:E7:58:77:9C:D1:8E:0C:28:E6:6D:28:12:61:A2:19:63:A6"]
+      }
+    }]
